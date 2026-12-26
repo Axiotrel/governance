@@ -963,8 +963,9 @@ dependencias=FT-169
 objetivo=Provar a descoberta, preservação e aplicação do contrato ao produto.
 resultado=35 suítes e prévia de pacote aprovadas. Evidência e limites no relatório.
 
-FT-171|nome=Entrega — Governança v0.1.27|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.003Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-171|nome=Entrega — Governança v0.1.27|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.003Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-171/request.md
 plano=constructor/reports/FT-171.md
 dependencias=FT-170
 objetivo=Validar, publicar, conferir e solicitar atualização por projeto.
+resultado=Release e issue conferidas, 13 conversas criadas e adoção local verificada. Evidências em constructor/reports/FT-171.md.
