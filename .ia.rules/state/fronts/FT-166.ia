@@ -1,0 +1,13 @@
+FT-166|nome=Testes — Intervenção autoral|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.495Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+origem=.ia.rules/state/requests/FT-158/request.md
+issue_id=github:Axiotrel/governance#30
+issue_repo=Axiotrel/governance
+issue_number=30
+issue_url=https://github.com/Axiotrel/governance/issues/30
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-167.md
+dependencias=FT-162
+objetivo=Exercitar critérios e regressões no construtor — Intervenção autoral.
+1/1 Exercitar critérios e regressões no construtor [pendente]
+  1/1 Verificar cobertura e preservação conforme plano [pendente]

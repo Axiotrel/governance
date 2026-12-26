@@ -1,0 +1,14 @@
+FT-156|nome=RCF — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+origem=.ia.rules/state/requests/FT-156/request.md
+adendo=.ia.rules/state/requests/FT-156/01.md
+issue_id=github:Axiotrel/governance#28
+issue_repo=Axiotrel/governance
+issue_number=28
+issue_url=https://github.com/Axiotrel/governance/issues/28
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-167.md
+dependencias=triagem de recusas e escopo
+objetivo=Confrontar fontes e consolidar no RCF §29 — Convergência e entrega WebApp.
+1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
+  1/1 Verificar cobertura e preservação conforme plano [pendente]

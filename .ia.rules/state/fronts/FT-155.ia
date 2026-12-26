@@ -1,0 +1,13 @@
+FT-155|nome=RCF — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+origem=.ia.rules/state/requests/FT-155/request.md
+issue_id=github:Axiotrel/governance#27
+issue_repo=Axiotrel/governance
+issue_number=27
+issue_url=https://github.com/Axiotrel/governance/issues/27
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-167.md
+dependencias=triagem de recusas e escopo
+objetivo=Confrontar fontes e consolidar no RCF §29 — Dispositivos e segunda tela.
+1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
+  1/1 Verificar cobertura e preservação conforme plano [pendente]
