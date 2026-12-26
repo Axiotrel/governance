@@ -840,3 +840,23 @@ release=pendente
   2/2 Incluir em release e encerrar issue [pendente]
 pendencias=Iniciar desenvolvimento e executar o plano da issue.
 origem=.ia.rules/state/requests/FT-157/request.md
+
+FT-158|nome=Normatizar/aprimorar assistência editorial autoral sem descaracterização, síntese redutiva ou perda de aprendizado|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261226.190451|atualizacao=20261226.190451
+objetivo=Implementar a issue aprovada github:Axiotrel/governance#30 com rastreabilidade ate o release.
+issue_id=github:Axiotrel/governance#30
+issue_repo=Axiotrel/governance
+issue_number=30
+issue_url=https://github.com/Axiotrel/governance/issues/30
+issue_state=aprovada
+release=pendente
+1/3 Analise e plano [pendente]
+  1/2 Validar escopo e criterios de aceite da issue [pendente]
+  2/2 Atualizar plano e contratos aplicaveis [pendente]
+2/3 Implementacao e validacao [pendente]
+  1/2 Implementar sem regressao [pendente]
+  2/2 Executar validacoes proporcionais [pendente]
+3/3 Entrega [pendente]
+  1/2 Commitar e publicar desenvolvimento [pendente]
+  2/2 Incluir em release e encerrar issue [pendente]
+pendencias=Iniciar desenvolvimento e executar o plano da issue.
+origem=.ia.rules/state/requests/FT-158/request.md
