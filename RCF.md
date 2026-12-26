@@ -1926,3 +1926,11 @@ A rota condicional DEVE atender comunicação entre dispositivos, saída secund�
 ### 29.4 Integridade editorial
 
 A edição do §22 DEVE decidir por trecho entre preservar, corrigir minimamente, sugerir, confirmar ou abster-se, com evidência, voz, força, narrativa, público e compreensão preservados. Conferir literalidade, contexto, atribuição e alcance antes de corrigir referência. Sinalizar lacunas sem fabricar fonte. A síntese conserva investigação, demonstração, ressalvas e vínculo da conclusão às provas. Aprendizado requer proveniência humana, validação e isolamento por autor e contexto. Sem benefício e segurança demonstrados é proibido criar perfil persistente. [ac9ed1c]
+
+## 30. Eficiência do código-fonte à distribuição
+
+Em toda linguagem e destino, o produto DEVE exigir otimização verificável tanto na fonte quanto no resultado efetivamente entregue. Para cada transformação e ferramenta aplicável, investigar práticas atuais e alternativas, localizar duplicação, expansão, retenção e desperdício introduzidos ou deslocados entre etapas. A reutilização na origem, a compressão e a habilitação de uma opção isolada NÃO DEVEM comprovar eficiência global. [PENDENTE-CODIGO]
+
+A comparação DEVE reproduzir a cadeia real por destino, relacionar unidades de origem a saídas e medir fonte, artefato armazenado e transferência efetiva separadamente. Avaliar manutenção, carga inicial e sob demanda, processamento, execução, compatibilidade e integridade semântica. Identificar custos indiretos, incerteza e limites de medição. Técnicas e ferramentas exemplificativas não restringem tecnologias nem dispensam investigação específica. [PENDENTE-CODIGO]
+
+O aceite DEVE confrontar o candidato com o predecessor e a base aprovada estável sob condições equivalentes. Exigir limites prévios, prova de equivalência funcional e ganho líquido comprovado para alegar melhoria. Bloquear perdas inclusive graduais, transferência de custo prejudicial, violação de contratos, ordem ou precedência e evidência insuficiente. Preservar o histórico ao reavaliar a base. Sem alternativa segura superior, justificar e conservar a opção conforme, registrando riscos e condições de revisão. [PENDENTE-CODIGO]

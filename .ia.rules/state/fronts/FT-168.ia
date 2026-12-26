@@ -1,4 +1,4 @@
-FT-168|nome=RCF — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:32Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-168|nome=RCF — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:32Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-168/request.md
 issue_id=github:Axiotrel/governance#31
 issue_repo=Axiotrel/governance
@@ -9,3 +9,4 @@ release=pendente
 plano=constructor/reports/FT-171.md
 dependencias=triagem da issue e das recusas
 objetivo=Estabelecer requisitos e critérios de comparação no RCF §30.
+resultado=RCF §30 com três unidades verificáveis e referências no plano.

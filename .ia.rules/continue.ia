@@ -924,7 +924,7 @@ dependencias=FT-163 a FT-166
 objetivo=Verificar pacote, publicar v0.1.26 e despachar chats após confirmação — Integração, release e pedidos de atualização.
 resultado=v0.1.26 publicada e conferida, issues 27–30 concluídas. 13 pedidos em 12 raízes. Recibos em .ia.rules/cache/FT-167-receipts.json. Adoções acompanhadas nos destinos. Matriz macOS em fila na conferência.
 
-FT-168|nome=RCF — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:32Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-168|nome=RCF — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:32Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-168/request.md
 issue_id=github:Axiotrel/governance#31
 issue_repo=Axiotrel/governance
@@ -935,8 +935,9 @@ release=pendente
 plano=constructor/reports/FT-171.md
 dependencias=triagem da issue e das recusas
 objetivo=Estabelecer requisitos e critérios de comparação no RCF §30.
+resultado=RCF §30 com três unidades verificáveis e referências no plano.
 
-FT-169|nome=Norma — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.001Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-169|nome=Norma — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.001Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-168/request.md
 issue_id=github:Axiotrel/governance#31
 issue_repo=Axiotrel/governance
