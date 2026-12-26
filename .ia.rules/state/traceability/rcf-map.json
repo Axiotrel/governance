@@ -5808,39 +5808,39 @@
       "artifacts": [
         "src/.ia.rules/resources/optimization.md"
       ],
-      "commit": "",
+      "commit": "a066c1bd6e9572c9cbb73217543bdf6b490d3db2",
       "ft": "FT-168",
       "id": "3837624d2a1f96177953d844",
       "line": 1932,
       "rcf": "RCF.md",
       "sentenceSha256": "9c6ff9dd0f5db24eaf776394e25ee7dc9c59d14f6c79ea6d6d4feb475ec11cc6",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
       "artifacts": [
         "src/.ia.rules/resources/optimization.md"
       ],
-      "commit": "",
+      "commit": "a066c1bd6e9572c9cbb73217543bdf6b490d3db2",
       "ft": "FT-168",
       "id": "d99528850760dee09c9de93f",
       "line": 1934,
       "rcf": "RCF.md",
       "sentenceSha256": "afa2fffba0b047ac3eae7e277f644c704a438d62d422cd65a3cd23775ff6a4da",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
       "artifacts": [
         "src/.ia.rules/resources/optimization.md"
       ],
-      "commit": "",
+      "commit": "a066c1bd6e9572c9cbb73217543bdf6b490d3db2",
       "ft": "FT-168",
       "id": "f3ee0fe48c3cbdfbf4a3489a",
       "line": 1936,
       "rcf": "RCF.md",
       "sentenceSha256": "fa9038a9b8069b001c4b74adc26f72920e891df2a28b75f602e54b5ebd1e0e7d",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     }
   ]
