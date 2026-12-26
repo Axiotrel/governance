@@ -1,11 +1,12 @@
-FT-170|nome=Testes — Eficiência da fonte à distribuição|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.002Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-170|nome=Testes — Eficiência da fonte à distribuição|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.002Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-168/request.md
 issue_id=github:Axiotrel/governance#31
 issue_repo=Axiotrel/governance
 issue_number=31
 issue_url=https://github.com/Axiotrel/governance/issues/31
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.27
 plano=constructor/reports/FT-171.md
 dependencias=FT-169
 objetivo=Provar a descoberta, preservação e aplicação do contrato ao produto.
+resultado=35 suítes e prévia de pacote aprovadas. Evidência e limites no relatório.
