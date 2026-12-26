@@ -741,25 +741,23 @@ objetivo=Validar fonte e distribuição, publicar somente com alteração do pro
 aceite=Evidência de testes, patch, SHA, tag, anexos, recibos e bloqueios por raiz.
 resultado=v0.1.25 publicada, confirmada e adotada em c4103fa. Dez despachos únicos. Recibos em .ia.rules/cache/FT-152-receipts.json.
 
-FT-153|nome=RCF — Cobertura e aprovação WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-153|nome=RCF — Cobertura e aprovação WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-153/request.md
 consolidada_em=FT-156 (#25 encerrada sem planejamento individual)
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Cobertura e aprovação WebApp.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-154|nome=RCF — Evidência de ciclos|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-154|nome=RCF — Evidência de ciclos|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-154/request.md
 consolidada_em=FT-156 (#26 encerrada sem planejamento individual)
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Evidência de ciclos.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-155|nome=RCF — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-155|nome=RCF — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-155/request.md
 issue_id=github:Axiotrel/governance#27
 issue_repo=Axiotrel/governance
@@ -770,10 +768,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Dispositivos e segunda tela.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-156|nome=RCF — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-156|nome=RCF — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:46:06Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-156/request.md
 adendo=.ia.rules/state/requests/FT-156/01.md
 issue_id=github:Axiotrel/governance#28
@@ -785,10 +782,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Convergência e entrega WebApp.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-157|nome=RCF — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:46:26Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-157|nome=RCF — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:46:26Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-157/request.md
 issue_id=github:Axiotrel/governance#29
 issue_repo=Axiotrel/governance
@@ -799,10 +795,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Componentes e ícones Web.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-158|nome=RCF — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:51Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-158|nome=RCF — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:51Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-158/request.md
 issue_id=github:Axiotrel/governance#30
 issue_repo=Axiotrel/governance
@@ -813,10 +808,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Intervenção autoral.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-159|nome=Norma — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.488Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-159|nome=Norma — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.488Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-155/request.md
 issue_id=github:Axiotrel/governance#27
 issue_repo=Axiotrel/governance
@@ -830,7 +824,7 @@ objetivo=Projetar em src e validar herança — Dispositivos e segunda tela.
 1/1 Projetar em src e validar herança [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-160|nome=Norma — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.489Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-160|nome=Norma — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.489Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-156/request.md
 adendo=.ia.rules/state/requests/FT-156/01.md
 issue_id=github:Axiotrel/governance#28
@@ -845,7 +839,7 @@ objetivo=Projetar em src e validar herança — Convergência e entrega WebApp.
 1/1 Projetar em src e validar herança [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-157/request.md
 issue_id=github:Axiotrel/governance#29
 issue_repo=Axiotrel/governance
@@ -859,7 +853,7 @@ objetivo=Projetar em src e validar herança — Componentes e ícones Web.
 1/1 Projetar em src e validar herança [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-162|nome=Norma — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.491Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-162|nome=Norma — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.491Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-158/request.md
 issue_id=github:Axiotrel/governance#30
 issue_repo=Axiotrel/governance

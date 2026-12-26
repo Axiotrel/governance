@@ -1,8 +1,7 @@
-FT-153|nome=RCF — Cobertura e aprovação WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-153|nome=RCF — Cobertura e aprovação WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-25T05:45:47Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-153/request.md
 consolidada_em=FT-156 (#25 encerrada sem planejamento individual)
 plano=constructor/reports/FT-167.md
 dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Cobertura e aprovação WebApp.
-1/1 Confrontar fontes e consolidar no RCF §29 [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.

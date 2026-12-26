@@ -1902,3 +1902,27 @@ O atualizador DEVE preservar a declaração local `agentsGovernance.release`. Po
 O orquestrador DEVE controlar a projeção sem efeitos e o preparo das versões, conferir o commit local contra a projeção e limitar a montagem às saídas declaradas para essa revisão. Antes do primeiro envio DEVE verificar os arquivos locais, notas, documentação, hashes e a rota única da CI. Só o gatilho oficial PODE enviar a sequência. [cf43874]
 
 Na CI o orquestrador DEVE qualificar a seleção completa antes da publicação e admitir um único publicador declarado, inclusive por API com rascunho idempotente. A evidência da execução DEVE vincular versão, revisão de preparo, gatilho, nomes, tamanhos e SHA-256. A confirmação DEVE confrontá-la com a tag e o conjunto remoto exato. Falha, divergência, prova ausente ou efeito concorrente DEVE bloquear o avanço. A retomada DEVE revalidar e reutilizar somente resultados íntegros da mesma entrega. [cf43874]
+
+## 29. Revisão e aceites especializados
+
+### 29.1 Convergência e decisão
+
+Todo agente, inclusive em Skill ou execução isolada, DEVE revisar criticamente cada processo, etapa e microetapa antes de avançar, confrontando resultado observado, requisitos, FTs, issues e TODOs pertinentes em qualquer estado, dependências, falsos resultados, qualidade, segurança e impacto acumulado. Status não prova entrega. Investigar, analisar, planejar, executar, testar, revisar e refinar apenas no âmbito autorizado. A verificação mínima é obrigatória mesmo quando trivial. Reiteração exige hipótese, sinal verificável e ganho ou redução de risco sob limites de tentativas, tempo, contexto, processamento e custo. Sem progresso, preservar estado e registrar limite, pendência e condição de retomada. Regressão exige pedido específico e confirmação explícita. [PENDENTE-CODIGO]
+
+A revisão DEVE tratar recorrência pela causa, separar evidência de hipótese e encaminhar ao responsável pela governança, integração, projeto corrente ou outro projeto colaborado, com deduplicação, sanitização e aceite reproduzível. Evento ou propriedade comum não autoriza ação externa. Toda decisão, inferência ou suposição autônoma exige comunicação concisa de motivo, dispensa de consulta e consequências, inclusive vantagens e custos. Lacuna menor inequívoca se resolve diretamente. Conflito material, preferência indeterminada ou permissão ausente exige consulta. [PENDENTE-CODIGO]
+
+### 29.2 WebApps e interfaces Web
+
+Em WebApp novo ou existente, o §28.1 DEVE cobrir cada requisito, operação, estado, exceção e interação, do levantamento real ao protótipo integral navegável e documentação versionados, aprovação humana formal, expressa e registrada, implementação fiel, testes e homologação. É PROIBIDO iniciar ou alterar UI definitiva antes da aprovação correspondente, aceitar ressalvas sem nova submissão, divergir unilateralmente ou publicar antes da homologação completa. Mudanças exigem revalidação e aprovação da versão afetada. [PENDENTE-CODIGO]
+
+Protótipo e entrega DEVEM demonstrar paridade em desktop, tablet e celular, dimensões e orientações distintas, temas claro e escuro, identidade, acessibilidade e todos os estados. Exigir TypeScript, TSX, SCSS e HTML na UI WebApp compatível, CSS primeiro, componentes reutilizáveis, decisões de plataforma justificadas e nome de binário por produto, arquitetura, SO e versão. Testar inclusive 2G e 3G quando houver tráfego. Exigir progresso fiel inclusive em segundo plano e início sequencial com indicador global até disponibilidade essencial, seguido de skeleton e complementação progressiva sem bloquear o utilizável. [PENDENTE-CODIGO]
+
+Em toda interface Web, protótipo e produção DEVEM selecionar e usar efetivamente o conjunto padrão do cenário de componentes e ícones, com Fluent em último recurso. Exceção somente por pedido expresso ou justificativa técnica documentada. Combinar quando superior, isolar e permitir substituição individual. Provar no artefato a exclusão automática ou equivalente de todos os recursos sem uso e a preservação das variantes necessárias. [PENDENTE-CODIGO]
+
+### 29.3 Comunicação distribuída e segunda tela
+
+A rota condicional DEVE atender comunicação entre dispositivos, saída secundária ou ambas sem impor infraestrutura alheia. Exigir critérios mensuráveis de capacidade, latência, continuidade, compatibilidade, segurança, privacidade e custo, separando negócio, estado, transporte e projeção. Para sessões, decidir topologia, descoberta, identidade, admissão, sincronização, ordenação, recuperação e eventual troca de coordenador. Para saída, discriminar monitor, receptor e navegador, isolando por participante e preservando a operação principal. Validar concorrência, falhas, reconexão e interoperabilidade nos ambientes previstos, sem universalizar limites ou pilha do exemplo. [PENDENTE-CODIGO]
+
+### 29.4 Integridade editorial
+
+A edição do §22 DEVE decidir por trecho entre preservar, corrigir minimamente, sugerir, confirmar ou abster-se, com evidência, voz, força, narrativa, público e compreensão preservados. Conferir literalidade, contexto, atribuição e alcance antes de corrigir referência. Sinalizar lacunas sem fabricar fonte. A síntese conserva investigação, demonstração, ressalvas e vínculo da conclusão às provas. Aprendizado requer proveniência humana, validação e isolamento por autor e contexto. Sem benefício e segurança demonstrados é proibido criar perfil persistente. [PENDENTE-CODIGO]
