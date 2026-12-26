@@ -1,4 +1,4 @@
-FT-164|nome=Testes — Convergência e entrega WebApp|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.493Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-164|nome=Testes — Convergência e entrega WebApp|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.493Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-156/request.md
 adendo=.ia.rules/state/requests/FT-156/01.md
 issue_id=github:Axiotrel/governance#28
@@ -6,9 +6,8 @@ issue_repo=Axiotrel/governance
 issue_number=28
 issue_url=https://github.com/Axiotrel/governance/issues/28
 issue_state=em_desenvolvimento
-release=pendente
+release=0.1.26
 plano=constructor/reports/FT-167.md
 dependencias=FT-160
 objetivo=Exercitar critérios e regressões no construtor — Convergência e entrega WebApp.
-1/1 Exercitar critérios e regressões no construtor [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Contratos em dist e testes de regressão aprovados. Evidências em constructor/reports/FT-167.md.

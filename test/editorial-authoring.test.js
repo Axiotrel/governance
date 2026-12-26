@@ -1,3 +1,7 @@
+// JeanCarloEM.com · https://jeancarloem.com · https://github.com/Axiotrel/governance
+// MPL-2.0 · https://www.mozilla.org/MPL/2.0/ · Uso, cópia e distribuição conforme licença, sem garantias.
+// RCF §29 · Aceite de contratos distribuídos.
+
 const assert = require("assert");
 
 const editorial = require("../.ia.rules/core/runtime/scripts/editorial-authoring.js");
@@ -39,5 +43,29 @@ assert.equal(editorial.applyEditorialEdits("voz", []).output, "voz");
 const assessment = editorial.assessIntelligibility("Termo técnico permanece.", { knownTerms: ["técnico"] });
 assert.deepEqual(assessment.findings, [{ code: "TERMO_SEM_EXPLICACAO", term: "técnico" }]);
 assert.equal(assessment.changed, false);
+
+// A mesma expressão exige decisões distintas conforme a evidência autoral.
+const voice = "Eu vi, eu vi os erro… E ouvi “os erro”, tal qual.";
+const correction = { start: voice.indexOf("erro"), expected: "erro", replacement: "erros", kind: "mechanical" };
+correction.end = correction.start + correction.expected.length;
+for (const runtime of [editorial, require("../dist/.ia.rules/core/runtime/scripts/editorial-authoring.js")]) {
+  const fixed = runtime.applyEditorialEdits(voice, [correction]);
+  assert.equal(fixed.output, "Eu vi, eu vi os erros… E ouvi “os erro”, tal qual.");
+  assert.equal(fixed.output, fixed.markedOutput);
+  assert.throws(() => runtime.applyEditorialEdits(voice, [{ ...correction, ambiguous: true }]),
+    /EDITORIAL_AMBIGUIDADE_ALTERADA/u);
+  const sentence = "Após três ensaios, só no terceiro, com a janela aberta, a leitura caiu.";
+  const alert = runtime.assessIntelligibility(sentence, { sentenceWordLimit: 8 });
+  assert.equal(alert.findings[0].code, "PERIODO_LONGO");
+  assert.equal(alert.changed, false);
+  const summary = runtime.applyEditorialEdits(sentence, [{
+    start: 0, end: sentence.length, expected: sentence, kind: "editorial",
+    replacement: "Em três ensaios, a leitura caiu só no terceiro, com a janela aberta."
+  }]);
+  assert.equal(summary.original, sentence);
+  assert.equal(summary.output, "Em três ensaios, a leitura caiu só no terceiro, com a janela aberta.");
+  assert.equal(summary.regions.length, 1);
+  assert.equal(summary.regions[0].transformed, true);
+}
 
 console.log("editorial-authoring.test.js: OK");

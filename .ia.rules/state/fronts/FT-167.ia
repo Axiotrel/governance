@@ -1,4 +1,4 @@
-FT-167|nome=Entrega — Integração, release e pedidos de atualização|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.496Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-167|nome=Entrega — Integração, release e pedidos de atualização|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.496Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-167/request.md
 adendo=.ia.rules/state/requests/FT-167/adendo-01.md
 plano=constructor/reports/FT-167.md

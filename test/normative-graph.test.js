@@ -1,13 +1,19 @@
+// JeanCarloEM.com · https://jeancarloem.com · https://github.com/Axiotrel/governance
+// MPL-2.0 · https://www.mozilla.org/MPL/2.0/ · Uso, cópia e distribuição conforme licença, sem garantias.
+// RCF §29 · Aceite de contratos distribuídos.
+
 const assert = require("assert");
 const childProcess = require("child_process");
 const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 
+/** Compara os bytes efetivos do artefato e da fonte. */
 function hash(filePath) {
   return crypto.createHash("sha256").update(fs.readFileSync(filePath)).digest("hex");
 }
 
+/** Verifica o grafo e sua projeção de consumo sem alterar o corpus. */
 function main() {
   const root = path.join(__dirname, "..");
   const indexPath = path.join(root, "src", ".ia.rules", "normative-index.json");
@@ -79,7 +85,61 @@ function main() {
   assert.deepEqual(index.paths.filter(p => p.nodes.includes(ui.id)).map(p => p.nodes), [["core.agents", ui.id]]);
   assert.ok(discovery.edges.some(edge => edge.to === ui.id && edge.mode === "passive" && edge.condition !== "always"));
   assert.equal(hash(path.join(root, "dist", ui.path)), hash(path.join(root, "src", ui.path)));
-  assert.equal(index.paths.length - editingPaths.length - consumerPaths.length - 1, 45);
+  // A inclusão só é válida se mantiver os caminhos históricos e não criar carga incondicional.
+  const additions = ["scenario.distributed", "capability.webapp", "capability.web-components"];
+  const routes = index.paths.filter(route => additions.includes(route.terminal));
+  assert.deepStrictEqual(routes.map(route => route.nodes), additions.map(id => ["core.agents", id]));
+  assert.equal(index.paths.length - editingPaths.length - consumerPaths.length - routes.length - 1, 45);
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, "dist/.ia.rules/release-manifest.json"), "utf8"));
+
+  /** Recupera o texto publicado e confronta destino, escopo e bytes da fonte. */
+  function contract(id) {
+    const node = discovery.nodes.find(candidate => candidate.id === id);
+    const published = path.join(root, "dist", node.path);
+    assert.ok(manifest.files.some(entry => entry.path === node.path), id);
+    assert.equal(hash(published), hash(path.join(root, "src", node.path)));
+    if (additions.includes(id)) {
+      assert.deepStrictEqual(node.roles, ["final", "constructor"]);
+      assert.ok(node.triggers.length && !node.triggers.includes("always"));
+      const edges = discovery.edges.filter(edge => edge.to === id);
+      assert.equal(edges.length, 1);
+      assert.equal(edges[0].mode, "passive");
+      assert.ok(edges[0].condition && edges[0].condition !== "always");
+    }
+    return fs.readFileSync(published, "utf8");
+  }
+
+  const devices = contract("scenario.distributed");
+  assert.match(devices, /Somente comunicação exige §2, somente saída exige §3, ambas exigem os dois/u);
+  for (const requirement of ["Nenhum limite do exemplo é universal", "bloqueio do antigo coordenador",
+    "antes** da serialização", "sem rede", "acesso revogado", "última vaga", "NAT restritivo"]) {
+    assert.ok(devices.includes(requirement), requirement);
+  }
+  const core = contract("core.authority");
+  assert.match(core, /DEVE conferir cada processo, etapa e microetapa/u);
+  assert.match(core, /Pendência NÃO DEVE virar conclusão/u);
+  assert.match(core, /Evento não autoriza execução/u);
+  const webapp = contract("capability.webapp");
+  assert.match(webapp, /PROIBIDO iniciar[^.]+aprovação humana formal[^.]+versão exata/u);
+  assert.match(webapp, /PROIBIDO publicar sem homologação concluída/u);
+  assert.match(webapp, /recursos essenciais[^.]+\. Imediatamente depois[^.]+skeleton/u);
+  for (const criterion of ["temas claro e escuro", "desktop, tablet e celular", "2G e 3G",
+    "TypeScript, TSX, SCSS e HTML", "CSS puro", "nova aprovação", "em segundo plano"]) {
+    assert.ok(webapp.includes(criterion), criterion);
+  }
+  const components = contract("capability.web-components");
+  for (const item of ["Web Awesome", "Adobe Spectrum", "Material Design 3", "Tailwind UI", "DaisyUI",
+    "Zag.js", "Shoelace", "última opção, Microsoft Fluent", "Font Awesome", "Lucide", "Tabler Icons",
+    "Phosphor Icons", "Heroicons", "Bootstrap Icons", "remoção individual", "build DEVE eliminar"]) {
+    assert.ok(components.includes(item), item);
+  }
+  for (const file of ["components.md", "webapp.md"]) {
+    assert.ok(contract("scenario.interface-design").includes("capabilities/" + file));
+    assert.ok(contract("scenario.web-page-like").includes("capabilities/" + file));
+  }
+  const authoring = contract("resource.editorial-authoring");
+  for (const rule of ["literalidade", "paráfrase", "preservando e sinalizando", "restaure a sustentação",
+    "NÃO DEVE criar perfil persistente", "Não atribua edição de IA"]) assert.ok(authoring.includes(rule), rule);
   assert.deepEqual(editingPaths.map(({ id, nodes }) => [id, nodes]), [
     ["path-046", ["core.agents", "scenario.normative-editing"]],
   ]);
