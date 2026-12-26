@@ -1,4 +1,4 @@
-FT-170|nome=Testes — Eficiência da fonte à distribuição|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.002Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+FT-170|nome=Testes — Eficiência da fonte à distribuição|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.002Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
 origem=.ia.rules/state/requests/FT-168/request.md
 issue_id=github:Axiotrel/governance#31
 issue_repo=Axiotrel/governance

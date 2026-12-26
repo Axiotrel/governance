@@ -47,13 +47,13 @@ O [núcleo de autoridade](src/.ia.rules/core/authority.md) orienta a revisão de
 <!-- agents:normative-metrics:start -->
 ### Métricas do grafo normativo
 
-Tokenizer exato: `tiktoken 0.13.0` (`o200k_base`, alvo `gpt-4o`); revisão `9bd9bdd`; fonte `84a68a19a41c`. [Mapa completo](src/.ia.rules/generated/normative-map.md).
+Tokenizer exato: `tiktoken 0.13.0` (`o200k_base`, alvo `gpt-4o`); revisão `0eba2ee`; fonte `6b80e924b617`. [Mapa completo](src/.ia.rules/generated/normative-map.md).
 
 O desvio padrão é populacional e considera uma observação por rota válida.
 
 | Terminal | Rotas | Mínimo | Média | Mediana | Desvio padrão | Máximo |
 |---|---:|---:|---:|---:|---:|---:|
-| Folha | 50 | 499 | 1531.52 | 1197.0 | 1300.69 | 8705 |
+| Folha | 51 | 499 | 1526.78 | 1208 | 1288.86 | 8705 |
 | Híbrido | 6 | 400 | 1483.67 | 1480.5 | 746.05 | 2770 |
 <!-- agents:normative-metrics:end -->
 
