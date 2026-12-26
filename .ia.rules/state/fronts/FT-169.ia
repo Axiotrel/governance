@@ -1,0 +1,11 @@
+FT-169|nome=Norma — Eficiência da fonte à distribuição|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.001Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+origem=.ia.rules/state/requests/FT-168/request.md
+issue_id=github:Axiotrel/governance#31
+issue_repo=Axiotrel/governance
+issue_number=31
+issue_url=https://github.com/Axiotrel/governance/issues/31
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-171.md
+dependencias=FT-168
+objetivo=Distribuir a rota transversal, seus gatilhos e critérios de rejeição.

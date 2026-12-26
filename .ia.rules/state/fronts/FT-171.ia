@@ -1,0 +1,5 @@
+FT-171|nome=Entrega — Governança v0.1.27|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-26T21:58:36.003Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-171/request.md
+origem=.ia.rules/state/requests/FT-171/request.md
+plano=constructor/reports/FT-171.md
+dependencias=FT-170
+objetivo=Validar, publicar, conferir e solicitar atualização por projeto.
