@@ -810,7 +810,7 @@ dependencias=triagem de recusas e escopo
 objetivo=Confrontar fontes e consolidar no RCF §29 — Intervenção autoral.
 resultado=Critérios consolidados no §29 e fundamentados em constructor/reports/FT-167.md.
 
-FT-159|nome=Norma — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.488Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-159|nome=Norma — Dispositivos e segunda tela|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.488Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-155/request.md
 issue_id=github:Axiotrel/governance#27
 issue_repo=Axiotrel/governance
@@ -821,10 +821,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=FT-155
 objetivo=Projetar em src e validar herança — Dispositivos e segunda tela.
-1/1 Projetar em src e validar herança [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Norma distribuída nas rotas do §29, sem redução das guardas anteriores.
 
-FT-160|nome=Norma — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.489Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-160|nome=Norma — Convergência e entrega WebApp|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.489Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-156/request.md
 adendo=.ia.rules/state/requests/FT-156/01.md
 issue_id=github:Axiotrel/governance#28
@@ -836,10 +835,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=FT-153, FT-154, FT-156
 objetivo=Projetar em src e validar herança — Convergência e entrega WebApp.
-1/1 Projetar em src e validar herança [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Norma distribuída nas rotas do §29, sem redução das guardas anteriores.
 
-FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-157/request.md
 issue_id=github:Axiotrel/governance#29
 issue_repo=Axiotrel/governance
@@ -850,10 +848,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=FT-157
 objetivo=Projetar em src e validar herança — Componentes e ícones Web.
-1/1 Projetar em src e validar herança [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Norma distribuída nas rotas do §29, sem redução das guardas anteriores.
 
-FT-162|nome=Norma — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.491Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-162|nome=Norma — Intervenção autoral|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.491Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-158/request.md
 issue_id=github:Axiotrel/governance#30
 issue_repo=Axiotrel/governance
@@ -864,10 +861,9 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=FT-158
 objetivo=Projetar em src e validar herança — Intervenção autoral.
-1/1 Projetar em src e validar herança [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Norma distribuída nas rotas do §29, sem redução das guardas anteriores.
 
-FT-163|nome=Testes — Dispositivos e segunda tela|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.492Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-163|nome=Testes — Dispositivos e segunda tela|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.492Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-155/request.md
 issue_id=github:Axiotrel/governance#27
 issue_repo=Axiotrel/governance
@@ -881,7 +877,7 @@ objetivo=Exercitar critérios e regressões no construtor — Dispositivos e seg
 1/1 Exercitar critérios e regressões no construtor [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-164|nome=Testes — Convergência e entrega WebApp|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.493Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-164|nome=Testes — Convergência e entrega WebApp|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.493Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-156/request.md
 adendo=.ia.rules/state/requests/FT-156/01.md
 issue_id=github:Axiotrel/governance#28
@@ -896,7 +892,7 @@ objetivo=Exercitar critérios e regressões no construtor — Convergência e en
 1/1 Exercitar critérios e regressões no construtor [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-165|nome=Testes — Componentes e ícones Web|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.494Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-165|nome=Testes — Componentes e ícones Web|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.494Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-157/request.md
 issue_id=github:Axiotrel/governance#29
 issue_repo=Axiotrel/governance
@@ -910,7 +906,7 @@ objetivo=Exercitar critérios e regressões no construtor — Componentes e íco
 1/1 Exercitar critérios e regressões no construtor [pendente]
   1/1 Verificar cobertura e preservação conforme plano [pendente]
 
-FT-166|nome=Testes — Intervenção autoral|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|criado_em=2026-12-26T19:04:40.495Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-166|nome=Testes — Intervenção autoral|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.495Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-158/request.md
 issue_id=github:Axiotrel/governance#30
 issue_repo=Axiotrel/governance

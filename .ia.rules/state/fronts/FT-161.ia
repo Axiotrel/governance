@@ -1,4 +1,4 @@
-FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-161|nome=Norma — Componentes e ícones Web|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.490Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-157/request.md
 issue_id=github:Axiotrel/governance#29
 issue_repo=Axiotrel/governance
@@ -9,5 +9,4 @@ release=pendente
 plano=constructor/reports/FT-167.md
 dependencias=FT-157
 objetivo=Projetar em src e validar herança — Componentes e ícones Web.
-1/1 Projetar em src e validar herança [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=Norma distribuída nas rotas do §29, sem redução das guardas anteriores.

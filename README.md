@@ -10,13 +10,15 @@
 [![GitHub Release](https://img.shields.io/github/v/release/Axiotrel/governance?display_name=tag&sort=semver)](https://github.com/Axiotrel/governance/releases/latest)
 [![Licença MPL-2.0](https://img.shields.io/github/license/Axiotrel/governance)](LICENSE)
 
-# Axiotrel — agents-governance
+# Axiotrel/governance
 
 **Axiotrel** e `agents.md` designam o mesmo construtor de normas. Uma distinção expressa ou uma referência inequívoca, como o arquivo `AGENTS.md` de outro projeto, prevalece. O desenvolvedor pode substituir a marca conforme o RCF §0.
 
 Governança operacional portátil para agentes de IA, distribuída como contratos, cenários, configuração e runtime reutilizáveis. Este repositório exerce simultaneamente os papéis de Repositório Final, para a própria operação, e de Construtor, ao gerar e publicar a Norma.
 
 ## Recursos
+
+O [núcleo de autoridade](src/.ia.rules/core/authority.md) orienta a revisão de cada etapa. Consulte os critérios de [comunicação e segunda tela](src/.ia.rules/scenarios/distributed/scenario.md), [aprovação de WebApps](src/.ia.rules/scenarios/web/page-like/capabilities/webapp.md), [componentes e ícones Web](src/.ia.rules/scenarios/web/page-like/capabilities/components.md) e [edição autoral](src/.ia.rules/resources/editorial-authoring.md) conforme a tarefa.
 
 - Governança de IA reutilizável entre repositórios.
 - Contexto seletivo reduz tokens e ruído.
@@ -45,14 +47,14 @@ Governança operacional portátil para agentes de IA, distribuída como contrato
 <!-- agents:normative-metrics:start -->
 ### Métricas do grafo normativo
 
-Tokenizer exato: `tiktoken 0.13.0` (`o200k_base`, alvo `gpt-4o`); revisão `8b27d34`; fonte `6473a5da74df`. [Mapa completo](src/.ia.rules/generated/normative-map.md).
+Tokenizer exato: `tiktoken 0.13.0` (`o200k_base`, alvo `gpt-4o`); revisão `9bd9bdd`; fonte `84a68a19a41c`. [Mapa completo](src/.ia.rules/generated/normative-map.md).
 
 O desvio padrão é populacional e considera uma observação por rota válida.
 
 | Terminal | Rotas | Mínimo | Média | Mediana | Desvio padrão | Máximo |
 |---|---:|---:|---:|---:|---:|---:|
-| Folha | 47 | 499 | 1514.6 | 1119 | 1322.96 | 8627 |
-| Híbrido | 6 | 400 | 1472.5 | 1480.5 | 755.09 | 2770 |
+| Folha | 50 | 499 | 1531.52 | 1197.0 | 1300.69 | 8705 |
+| Híbrido | 6 | 400 | 1483.67 | 1480.5 | 746.05 | 2770 |
 <!-- agents:normative-metrics:end -->
 
 ## Contratos de scripts
