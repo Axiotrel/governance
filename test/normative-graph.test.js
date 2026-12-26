@@ -1,6 +1,6 @@
 // JeanCarloEM.com · https://jeancarloem.com · https://github.com/Axiotrel/governance
 // MPL-2.0 · https://www.mozilla.org/MPL/2.0/ · Uso, cópia e distribuição conforme licença, sem garantias.
-// RCF §29 · Aceite de contratos distribuídos.
+// RCF §§29–30 · Aceite de contratos distribuídos.
 
 const assert = require("assert");
 const childProcess = require("child_process");
@@ -86,7 +86,7 @@ function main() {
   assert.ok(discovery.edges.some(edge => edge.to === ui.id && edge.mode === "passive" && edge.condition !== "always"));
   assert.equal(hash(path.join(root, "dist", ui.path)), hash(path.join(root, "src", ui.path)));
   // A inclusão só é válida se mantiver os caminhos históricos e não criar carga incondicional.
-  const additions = ["scenario.distributed", "capability.webapp", "capability.web-components"];
+  const additions = ["scenario.distributed", "capability.webapp", "capability.web-components", "resource.optimization"];
   const routes = index.paths.filter(route => additions.includes(route.terminal));
   assert.deepStrictEqual(routes.map(route => route.nodes), additions.map(id => ["core.agents", id]));
   assert.equal(index.paths.length - editingPaths.length - consumerPaths.length - routes.length - 1, 45);
@@ -119,6 +119,29 @@ function main() {
   assert.match(core, /DEVE conferir cada processo, etapa e microetapa/u);
   assert.match(core, /Pendência NÃO DEVE virar conclusão/u);
   assert.match(core, /Evento não autoriza execução/u);
+  // Uma única cópia na saída e uma rota direta evitam custo em cenários alheios.
+  const optimization = contract("resource.optimization");
+  const resource = index.nodes.find(node => node.id === "resource.optimization");
+  assert.match(core, /DEVE aplicar `\.\.\/resources\/optimization\.md` da fonte à entrega/u);
+  assert.equal(resource.type, "leaf");
+  assert.deepStrictEqual(resource.triggers, ["source code", "artifact generation", "build optimization", "artifact distribution"]);
+  assert.equal(manifest.files.filter(file => file.path === resource.path).length, 1);
+  const canonical = optimization.replace(/\r\n/gu, "\n");
+  assert.equal(Buffer.byteLength(canonical), resource.bytes);
+  assert.equal(crypto.createHash("sha256").update(canonical).digest("hex"), resource.sha256);
+  assert.ok(!core.includes(canonical.trim()));
+  const entry = index.nodes.find(node => node.id === index.root);
+  assert.equal(routes.find(route => route.terminal === resource.id).tokens, entry.tokens + resource.tokens);
+
+  // O texto distribuído governa o aceite inclusive quando só a transferência melhora.
+  for (const requirement of [
+    "DEVE investigar práticas atuais", "candidato, predecessor e base aprovada estável",
+    "pontos independentes de mudança", "bytes redundantes por etapa", "transferência observada",
+    "Simulação local DEVE ser identificada como estimativa", "gzip, Brotli", "especificidade e ordem",
+    "tree-shaking", "efeitos colaterais", "code splitting", "LTO", "compatibilidade binária",
+    "Prove equivalência", "PROIBIDO aceitar regressão cumulativa", "deslocamento de custo",
+    "DEVE bloquear o aceite afetado", "Preserve a série histórica",
+  ]) assert.ok(canonical.includes(requirement), requirement);
   const webapp = contract("capability.webapp");
   assert.match(webapp, /PROIBIDO iniciar[^.]+aprovação humana formal[^.]+versão exata/u);
   assert.match(webapp, /PROIBIDO publicar sem homologação concluída/u);
