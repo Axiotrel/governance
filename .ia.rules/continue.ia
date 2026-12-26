@@ -916,11 +916,10 @@ dependencias=FT-162
 objetivo=Exercitar critérios e regressões no construtor — Intervenção autoral.
 resultado=Contratos em dist e testes de regressão aprovados. Evidências em constructor/reports/FT-167.md.
 
-FT-167|nome=Entrega — Integração, release e pedidos de atualização|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|criado_em=2026-12-26T19:04:40.496Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
+FT-167|nome=Entrega — Integração, release e pedidos de atualização|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-26T19:04:40.496Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-167/request.md
 origem=.ia.rules/state/requests/FT-167/request.md
 adendo=.ia.rules/state/requests/FT-167/adendo-01.md
 plano=constructor/reports/FT-167.md
 dependencias=FT-163 a FT-166
 objetivo=Verificar pacote, publicar v0.1.26 e despachar chats após confirmação — Integração, release e pedidos de atualização.
-1/1 Verificar pacote, publicar v0.1.26 e despachar chats após confirmação [pendente]
-  1/1 Verificar cobertura e preservação conforme plano [pendente]
+resultado=v0.1.26 publicada e conferida, issues 27–30 concluídas. 13 pedidos em 12 raízes. Recibos em .ia.rules/cache/FT-167-receipts.json. Adoções acompanhadas nos destinos. Matriz macOS em fila na conferência.
