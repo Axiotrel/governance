@@ -1,6 +1,6 @@
 # GD19 · Comportamento de agentes e navegação
 
-[Índice e critérios de evidência](index.md) · Recurso distribuído `resource.game.agents` · RCF §31
+[Índice e critérios de evidência](index.md) · Recurso distribuído `resource.game.npc` · RCF §31
 
 **Decisão** — definir decisão ou navegação de NPC. O mesmo método ajuda a simular decisões de entidades autônomas em ambiente virtual. Fora de escopo — orquestrar agentes de desenvolvimento.
 

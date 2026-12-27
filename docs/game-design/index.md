@@ -26,7 +26,7 @@ A tabela liga a pergunta à pesquisa e à norma. Cada estudo contém achados num
 | [GD16 · Relógios, colisão e simulação](simulation.md) | simular movimento independente da renderização | [política temporal e reprodução física](../../src/.ia.rules/resources/game/simulation.md) |
 | [GD17 · Desempenho e escalabilidade](performance.md) | estabilizar quadros de cena interativa | [perfil reproduzível por dispositivo](../../src/.ia.rules/resources/game/performance.md) |
 | [GD18 · Multijogador, autoridade e convivência](netcode.md) | sincronizar simulação colaborativa com latência | [protocolo temporal e ensaio de partida](../../src/.ia.rules/resources/game/netcode.md) |
-| [GD19 · Comportamento de agentes e navegação](agents.md) | simular decisões de entidades autônomas em ambiente virtual | [modelo de percepção, escolha e rota](../../src/.ia.rules/resources/game/agents.md) |
+| [GD19 · Comportamento de agentes e navegação](npc.md) | simular decisões de entidades autônomas em ambiente virtual | [modelo de percepção, escolha e rota](../../src/.ia.rules/resources/game/npc.md) |
 | [GD20 · Geração procedural e coautoria](procedural.md) | produzir cenários variados de treinamento sob restrições | [gerador limitado com validador independente](../../src/.ia.rules/resources/game/procedural.md) |
 | [GD21 · IA na concepção, planejamento e código](creation.md) | usar IA para prototipar interação executável | [comparação de alternativas e prova executável](../../src/.ia.rules/resources/game/creation.md) |
 | [GD22 · IA para ativos, ilustração e movimento](synthetic.md) | prototipar ilustração ou avatar assistido por IA | [folha de consistência e registro de procedência](../../src/.ia.rules/resources/game/synthetic.md) |
