@@ -1,0 +1,6 @@
+FT-174|nome=Norma — Práticas de jogos sob demanda|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.532Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=FT-173
+objetivo=Distribuir folhas independentes por atividade, extensíveis fora de jogos.

@@ -969,3 +969,38 @@ plano=constructor/reports/FT-171.md
 dependencias=FT-170
 objetivo=Validar, publicar, conferir e solicitar atualização por projeto.
 resultado=Release e issue conferidas, 13 conversas criadas e adoção local verificada. Evidências em constructor/reports/FT-171.md.
+
+FT-172|nome=Estudos de Game Design e produção|tipo=pesquisa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.530Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=triagem da solicitação
+objetivo=Registrar todos os achados, evidências, limites e lacunas na documentação consultável.
+
+FT-173|nome=RCF — Conhecimento e rotas seletivas|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.531Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=FT-172
+objetivo=Rastrear o anexo ao §31, com condições, composição, limites e evidência.
+
+FT-174|nome=Norma — Práticas de jogos sob demanda|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.532Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=FT-173
+objetivo=Distribuir folhas independentes por atividade, extensíveis fora de jogos.
+
+FT-175|nome=Testes — Seleção e cobertura|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.533Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=FT-174
+objetivo=Provar rastreabilidade, seleção positiva e negativa, custo e integridade da distribuição.
+
+FT-176|nome=Integração e entrega v0.1.28|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.534Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+origem=.ia.rules/state/requests/FT-172/request.md
+adendo=.ia.rules/state/requests/FT-172/entrega.md
+plano=constructor/reports/FT-176.md
+dependencias=FT-175
+objetivo=Validar a integração, publicar, conferir e pedir atualização econômica após a release.
