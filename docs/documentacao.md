@@ -2,6 +2,10 @@
 
 Na página de releases, baixe **Documentação (ZIP)** para consultar a documentação e o contrato daquela versão sem conexão. A partir da v0.1.20, o arquivo se chama `documentation-v<VERSÃO>.pkzip` para que atualizadores antigos reconheçam apenas o pacote do produto como instalável. Se o seu descompactador exigir a extensão `.zip`, renomeie o arquivo baixado. Na v0.1.19, ele se chama `documentation-v0.1.19.zip`. [Releases do Axiotrel](https://github.com/Axiotrel/governance/releases)
 
+## Game Design e produção interativa
+
+O [índice dos estudos](game-design/index.md) liga cada decisão às fontes, aos ensaios e à instrução correspondente no ZIP de documentação.
+
 ## Publicar o pacote de um produto
 
 Em `package.json`, preserve os demais campos de `agentsGovernance` e acrescente uma seleção explícita como esta dentro desse objeto.

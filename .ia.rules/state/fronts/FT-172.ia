@@ -1,6 +1,7 @@
-FT-172|nome=Estudos de Game Design e produção|tipo=pesquisa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.530Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+FT-172|nome=Estudos de Game Design e produção|tipo=pesquisa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.530Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
 origem=.ia.rules/state/requests/FT-172/request.md
 adendo=.ia.rules/state/requests/FT-172/entrega.md
 plano=constructor/reports/FT-176.md
 dependencias=triagem da solicitação
 objetivo=Registrar todos os achados, evidências, limites e lacunas na documentação consultável.
+resultado=90 achados em 27 estudos, matriz e caso integrado em docs/game-design/index.md. Limites e revisões documentados.

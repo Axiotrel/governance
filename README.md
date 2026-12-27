@@ -18,6 +18,8 @@ Governança operacional portátil para agentes de IA, distribuída como contrato
 
 ## Recursos
 
+Consulte os [estudos de Game Design e desenvolvimento de jogos](docs/game-design/index.md) por atividade ou acompanhe o [exemplo de produção](docs/game-design/caso.md).
+
 O [núcleo de autoridade](src/.ia.rules/core/authority.md) orienta a revisão de cada etapa. Consulte os critérios de [comunicação e segunda tela](src/.ia.rules/scenarios/distributed/scenario.md), [aprovação de WebApps](src/.ia.rules/scenarios/web/page-like/capabilities/webapp.md), [componentes e ícones Web](src/.ia.rules/scenarios/web/page-like/capabilities/components.md) e [edição autoral](src/.ia.rules/resources/editorial-authoring.md) conforme a tarefa.
 
 - Governança de IA reutilizável entre repositórios.

@@ -970,14 +970,15 @@ dependencias=FT-170
 objetivo=Validar, publicar, conferir e solicitar atualização por projeto.
 resultado=Release e issue conferidas, 13 conversas criadas e adoção local verificada. Evidências em constructor/reports/FT-171.md.
 
-FT-172|nome=Estudos de Game Design e produção|tipo=pesquisa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.530Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+FT-172|nome=Estudos de Game Design e produção|tipo=pesquisa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.530Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
 origem=.ia.rules/state/requests/FT-172/request.md
 adendo=.ia.rules/state/requests/FT-172/entrega.md
 plano=constructor/reports/FT-176.md
 dependencias=triagem da solicitação
 objetivo=Registrar todos os achados, evidências, limites e lacunas na documentação consultável.
+resultado=90 achados em 27 estudos, matriz e caso integrado em docs/game-design/index.md. Limites e revisões documentados.
 
-FT-173|nome=RCF — Conhecimento e rotas seletivas|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.531Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+FT-173|nome=RCF — Conhecimento e rotas seletivas|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.531Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
 origem=.ia.rules/state/requests/FT-172/request.md
 adendo=.ia.rules/state/requests/FT-172/entrega.md
 plano=constructor/reports/FT-176.md
