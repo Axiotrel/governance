@@ -1,0 +1,6 @@
+FT-177|nome=Apresentação do Axiotrel e guia de operação|tipo=documentacao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:50:13.269Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-177/request.md
+origem=.ia.rules/state/requests/FT-177/request.md
+dependencias=FT-176 concluída e RCF §27.1
+objetivo=Atualizar README.md com funcionalidades verificadas e diferenciais da v0.1.28. Preservar métricas e contratos, sinalizar limites e facilitar o primeiro uso.
+plano=1/2 Confrontar README c1e43eb, produto e padrões de apresentação do GitHub. 2/2 Separar referência operacional, verificar links, indicadores, comandos sem efeitos, teste de consumidor e mapa. Sem mudança de contrato ou reedição da release.
+sha256=7425d57b69c9c9187af94547604b06db6959ed067dc5a9e755a8143509667728
