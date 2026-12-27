@@ -5854,13 +5854,13 @@
         "src/.ia.rules/resources/game/production.md",
         "src/.ia.rules/resources/game/prototype.md"
       ],
-      "commit": "",
+      "commit": "f160dff16a93c5e7f7564ce22f07dd542609c693",
       "ft": "FT-173",
       "id": "c905aeba5411349ce2bffb96",
       "line": 1940,
       "rcf": "RCF.md",
       "sentenceSha256": "fb1fa2294ed0fff7fd009b54a2d4e697db67509126a18713cedd48296652c9ad",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5880,13 +5880,13 @@
         "src/.ia.rules/resources/game/simulation.md",
         "src/.ia.rules/resources/game/story.md"
       ],
-      "commit": "",
+      "commit": "f160dff16a93c5e7f7564ce22f07dd542609c693",
       "ft": "FT-173",
       "id": "d869182a72c4185b5629fd8d",
       "line": 1942,
       "rcf": "RCF.md",
       "sentenceSha256": "a7b7c2c2c750347c960e53962424a5cf2d333ccc8b6638a55b5055f7f488f160",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5898,13 +5898,13 @@
         "src/.ia.rules/resources/game/qa.md",
         "src/.ia.rules/resources/game/synthetic.md"
       ],
-      "commit": "",
+      "commit": "f160dff16a93c5e7f7564ce22f07dd542609c693",
       "ft": "FT-173",
       "id": "5e8dee12ecefd87618521001",
       "line": 1944,
       "rcf": "RCF.md",
       "sentenceSha256": "0497f54ec2cc0743b950773cd0c4ae654813632f8ece819705e6f8415e3c52fb",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5913,13 +5913,13 @@
         "src/.ia.rules/distribution/source-manifest.json",
         "src/.ia.rules/normative-index.json"
       ],
-      "commit": "",
+      "commit": "f160dff16a93c5e7f7564ce22f07dd542609c693",
       "ft": "FT-173",
       "id": "16c9038243c0587446605b55",
       "line": 1946,
       "rcf": "RCF.md",
       "sentenceSha256": "cf5658587c534f6520c6dfb789c44b30391b76335f5ed743bcab26da0ed39462",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5928,13 +5928,13 @@
         "src/.ia.rules/distribution/source-manifest.json",
         "src/.ia.rules/normative-index.json"
       ],
-      "commit": "",
+      "commit": "f160dff16a93c5e7f7564ce22f07dd542609c693",
       "ft": "FT-173",
       "id": "618aaffad44f1794afa032c4",
       "line": 1948,
       "rcf": "RCF.md",
       "sentenceSha256": "c8763d83e856af3d6fca831f48e8943130e2d435cbf99f457db8a6f59c6c307f",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     }
   ]
