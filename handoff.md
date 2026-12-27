@@ -3,4 +3,4 @@
 
 Resumo operacional gerado de `.ia.rules/continue.ia`.
 
-- **FT-176** — Integração e entrega v0.1.28. Validar a integração, publicar, conferir e pedir atualização econômica após a release.
+Nenhuma FT em andamento.

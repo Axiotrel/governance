@@ -1002,9 +1002,10 @@ dependencias=FT-174
 objetivo=Provar rastreabilidade, seleção positiva e negativa, custo e integridade da distribuição.
 resultado=35 suítes, prévia npm, seis mutações rejeitadas e paridade confirmadas. Relatório FT-176.
 
-FT-176|nome=Integração e entrega v0.1.28|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.534Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+FT-176|nome=Integração e entrega v0.1.28|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.534Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
 origem=.ia.rules/state/requests/FT-172/request.md
 adendo=.ia.rules/state/requests/FT-172/entrega.md
 plano=constructor/reports/FT-176.md
 dependencias=FT-175
 objetivo=Validar a integração, publicar, conferir e pedir atualização econômica após a release.
+resultado=v0.1.28 publicada e conferida. 14 chats para 14 projetos. Adoção nesta raiz verificada. Provas em constructor/reports/FT-176.md.
