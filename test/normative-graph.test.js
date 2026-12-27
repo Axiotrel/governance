@@ -1,12 +1,13 @@
 // JeanCarloEM.com · https://jeancarloem.com · https://github.com/Axiotrel/governance
 // MPL-2.0 · https://www.mozilla.org/MPL/2.0/ · Uso, cópia e distribuição conforme licença, sem garantias.
-// RCF §§29–30 · Aceite de contratos distribuídos.
+// RCF §§29–31 · Aceite de contratos distribuídos.
 
 const assert = require("assert");
 const childProcess = require("child_process");
 const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
+const { gameIds, verifyGameResources } = require("./game-resources");
 
 /** Compara os bytes efetivos do artefato e da fonte. */
 function hash(filePath) {
@@ -86,7 +87,7 @@ function main() {
   assert.ok(discovery.edges.some(edge => edge.to === ui.id && edge.mode === "passive" && edge.condition !== "always"));
   assert.equal(hash(path.join(root, "dist", ui.path)), hash(path.join(root, "src", ui.path)));
   // A inclusão só é válida se mantiver os caminhos históricos e não criar carga incondicional.
-  const additions = ["scenario.distributed", "capability.webapp", "capability.web-components", "resource.optimization"];
+  const additions = ["scenario.distributed", "capability.webapp", "capability.web-components", "resource.optimization", ...gameIds];
   const routes = index.paths.filter(route => additions.includes(route.terminal));
   assert.deepStrictEqual(routes.map(route => route.nodes), additions.map(id => ["core.agents", id]));
   assert.equal(index.paths.length - editingPaths.length - consumerPaths.length - routes.length - 1, 45);
@@ -109,6 +110,7 @@ function main() {
     return fs.readFileSync(published, "utf8");
   }
 
+  verifyGameResources(root, index, discovery, manifest, contract);
   const devices = contract("scenario.distributed");
   assert.match(devices, /Somente comunicação exige §2, somente saída exige §3, ambas exigem os dois/u);
   for (const requirement of ["Nenhum limite do exemplo é universal", "bloqueio do antigo coordenador",
