@@ -1,4 +1,4 @@
-FT-175|nome=Testes — Seleção e cobertura|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.533Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
+FT-175|nome=Testes — Seleção e cobertura|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-27T17:24:35.533Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-172/request.md
 origem=.ia.rules/state/requests/FT-172/request.md
 adendo=.ia.rules/state/requests/FT-172/entrega.md
 plano=constructor/reports/FT-176.md

@@ -36,6 +36,12 @@ A tabela liga a pergunta à pesquisa e à norma. Cada estudo contém achados num
 | [GD26 · Integração, localização e lançamento](delivery.md) | distribuir experiência interativa multiplataforma | [matriz de distribuição e reversão](../../src/.ia.rules/resources/game/delivery.md) |
 | [GD27 · Evolução, telemetria e proteção do jogador](live.md) | avaliar intervenção em experiência interativa recorrente | [plano de observação e interrupção](../../src/.ia.rules/resources/game/live.md) |
 
+## Consulta seletiva
+
+Na edição instalada, use a descoberta já validada pela governança. Localize os metadados da atividade atual antes de ler a instrução. Por exemplo, uma busca literal por `resource.game.animation` em `.ia.rules/generated/discovery.json` recupera o nó e sua condição. Para uma tarefa nova, procure a finalidade em `triggers`, confira a exclusão na aresta correspondente e abra apenas o `path` aplicável. A busca textual só reduz a leitura. A decisão considera significado, inclusive sinônimos. Uma menção a animação no histórico não ativa a folha.
+
+Uma vez selecionada a atividade, consulte a ficha de mesmo nome no ZIP de documentação apenas quando precisar da fundamentação, alternativas ou exemplo. Para revisão de um achado, localize o identificador dentro da ficha. Use a documentação da mesma versão que está instalada.
+
 ## Como interpretar a pesquisa
 
 A revisão dirigida combinou consultas a artigos e anais, sínteses, documentação das ferramentas, estudos de produção, apresentações e diários profissionais. O recorte inclui fundamentos históricos e trabalhos disponíveis até a data acima. Foram registrados 90 achados, incluindo resultados negativos e incertezas. Os vínculos de cada ficha servem para aprofundar ou contestar uma conclusão. Quando só o resumo, trecho, ficha de publicação ou descrição da palestra estava acessível, o registro limita a atribuição ao que estava visível.
