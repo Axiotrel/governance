@@ -1,5 +1,6 @@
-FT-181|nome=Entrega e adoção da governança v0.1.29|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.262Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+FT-181|nome=Entrega e adoção da governança v0.1.29|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.262Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-181/request.md
 plano=constructor/reports/FT-181.md
 dependencias=FT-180
 objetivo=Publicar pelo orquestrador. Conferir tag, anexos, fechamento da issue, branches e atualização nesta raiz. Só depois da publicação confirmada, solicitar uma atualização por projeto no cliente com modelo econômico, comandos herdados e limites locais. Nenhuma escrita em outra raiz por esta execução.
+resultado=Release v0.1.29 e issue 32 conferidas, matriz aprovada, 16 pedidos enviados e adoção local validada em bf42b96. Divergência do verificador documentada.

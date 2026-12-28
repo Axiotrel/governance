@@ -3,4 +3,4 @@
 
 Resumo operacional gerado de `.ia.rules/continue.ia`.
 
-- **FT-181** — Entrega e adoção da governança v0.1.29. Publicar pelo orquestrador. Conferir tag, anexos, fechamento da issue, branches e atualização nesta raiz. Só depois da publicação confirmada, solicitar uma atualização por projeto no cliente com modelo econômico, comandos herdados e limites locais. Nenhuma escrita em outra raiz por esta execução.
+Nenhuma FT em andamento.
