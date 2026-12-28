@@ -1,4 +1,4 @@
-FT-179|nome=Norma de despacho pelo Supervisor|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.260Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+FT-179|nome=Norma de despacho pelo Supervisor|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.260Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-178/request.md
 issue_id=github:Axiotrel/governance#32
 issue_repo=Axiotrel/governance

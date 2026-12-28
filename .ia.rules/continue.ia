@@ -1018,7 +1018,7 @@ plano=1/2 Confrontar README c1e43eb, produto e padrões de apresentação do Git
 sha256=7425d57b69c9c9187af94547604b06db6959ed067dc5a9e755a8143509667728
 resultado=README e docs/operacao.md revistos após a v0.1.28. Conferidos 140 links internos, 13 destinos externos e 34 comandos no package.json. Indicadores do GitHub mantidos. Shields indisponível em duas tentativas, substituído por links. Matriz 52147482418 com Ubuntu e Windows aprovados e macOS em fila. Mapa, testes de documentação, npm run check e simulação de atualização aprovados.
 
-FT-178|nome=Normatizar o uso obrigatório do Localworker por padrão|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:03:20Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+FT-178|nome=Normatizar o uso obrigatório do Localworker por padrão|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:03:20Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-178/request.md
 issue_id=github:Axiotrel/governance#32
 issue_repo=Axiotrel/governance
@@ -1029,8 +1029,9 @@ release=pendente
 plano=constructor/reports/FT-181.md
 dependencias=triagem da issue e recusas
 objetivo=Fixar no RCF os critérios de disponibilidade, compatibilidade, exceções e custo global sob o §25.
+resultado=RCF §32, três requisitos em preparação validada no mapa.
 
-FT-179|nome=Norma de despacho pelo Supervisor|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.260Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+FT-179|nome=Norma de despacho pelo Supervisor|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.260Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-178/request.md
 issue_id=github:Axiotrel/governance#32
 issue_repo=Axiotrel/governance
