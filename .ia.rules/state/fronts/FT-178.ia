@@ -1,0 +1,11 @@
+FT-178|nome=Normatizar o uso obrigatório do Localworker por padrão|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:03:20Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+origem=.ia.rules/state/requests/FT-178/request.md
+issue_id=github:Axiotrel/governance#32
+issue_repo=Axiotrel/governance
+issue_number=32
+issue_url=https://github.com/Axiotrel/governance/issues/32
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-181.md
+dependencias=triagem da issue e recusas
+objetivo=Fixar no RCF os critérios de disponibilidade, compatibilidade, exceções e custo global sob o §25.

@@ -1,0 +1,11 @@
+Ao final, publique release acrescido de 0.0.1 - fica previamente e expressamente autorizado a publicação do release.\
+Após publicado o release, crie uma nova conversa de chat em cada projeto existente na interface chatGPT, incluindo este mesmo, solicitando a atualização da governança para a ultima versão releaded - por ser um procedimento simples, o modelo de IA escolhido para esses chats DEVE ser o com menor consumo de tokens, mas ainda capaz de executar a tarefa solicitada - está autorizado, expressamente e previamente, a criação de novo chat, entre projetos/repositórios distintos exclusivamente para esta finalidade.
+Ao criar os chats de atualização nos demais projetos, deixe explicito que eles devem executar os comandos nativos herdados e disponibilizados pela governança e que, não devem requerer que o repositório seja o da governança, já que eles são repositório consumidores, devendo apenas resolver problemas específicos, em sua alçada, caso o mecanismo oficial falhe.
+
+---
+
+Consulte e implemente as issues abertas deste repositório, de forma consolidada com eventuais issues/TO-DOS/FTs existentes (e/ou já em andamento). Fica expressamente autorizado a normatização e implementação desde que seja garantindo a inexistência de degradação ou regressão ainda que paulatinos.\
+Mantenha a árvore git limpa com commit e push continuos.\
+Ao final, publique release acrescido de 0.0.1 - fica previamente e expressamente autorizado a publicação do release.
+Após publicado o release, crie uma nova conversa de chat em cada projeto existente na interface chatGPT, incluindo este mesmo, solicitando a atualização da governança para a ultima versão releaded - por ser um procedimento simples, o modelo de IA escolhido para esses chats DEVE ser o com menor consumo de tokens, mas ainda capaz de executar a tarefa solicitada - está autorizado, expressamente e previamente, a criação de novo chat, entre projetos/repositórios distintos exclusivamente para esta finalidade.\
+Ao criar os chats de atualização nos demais projetos, deixe explicito que eles devem executar os comandos nativos herdados e disponibilizados pela governança e que, não devem requerer que o repositório seja o da governança, já que eles são repositório consumidores, devendo apenas resolver problemas específicos, em sua alçada, caso o mecanismo oficial falhe.

@@ -1018,22 +1018,44 @@ plano=1/2 Confrontar README c1e43eb, produto e padrões de apresentação do Git
 sha256=7425d57b69c9c9187af94547604b06db6959ed067dc5a9e755a8143509667728
 resultado=README e docs/operacao.md revistos após a v0.1.28. Conferidos 140 links internos, 13 destinos externos e 34 comandos no package.json. Indicadores do GitHub mantidos. Shields indisponível em duas tentativas, substituído por links. Matriz 52147482418 com Ubuntu e Windows aprovados e macOS em fila. Mapa, testes de documentação, npm run check e simulação de atualização aprovados.
 
-FT-178|nome=Normatizar o uso obrigatório do Localworker por padrão|escopo=Tecnico|prioridade=alta|status=em_andamento|inicio=20261228.180320|atualizacao=20261228.180320
-objetivo=Implementar a issue aprovada github:Axiotrel/governance#32 com rastreabilidade ate o release.
+FT-178|nome=Normatizar o uso obrigatório do Localworker por padrão|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:03:20Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+origem=.ia.rules/state/requests/FT-178/request.md
 issue_id=github:Axiotrel/governance#32
 issue_repo=Axiotrel/governance
 issue_number=32
 issue_url=https://github.com/Axiotrel/governance/issues/32
 issue_state=em_desenvolvimento
 release=pendente
-1/3 Analise e plano [pendente]
-  1/2 Validar escopo e criterios de aceite da issue [pendente]
-  2/2 Atualizar plano e contratos aplicaveis [pendente]
-2/3 Implementacao e validacao [pendente]
-  1/2 Implementar sem regressao [pendente]
-  2/2 Executar validacoes proporcionais [pendente]
-3/3 Entrega [pendente]
-  1/2 Commitar e publicar desenvolvimento [pendente]
-  2/2 Incluir em release e encerrar issue [pendente]
-pendencias=Iniciar desenvolvimento e executar o plano da issue.
+plano=constructor/reports/FT-181.md
+dependencias=triagem da issue e recusas
+objetivo=Fixar no RCF os critérios de disponibilidade, compatibilidade, exceções e custo global sob o §25.
+
+FT-179|nome=Norma de despacho pelo Supervisor|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.260Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-178/request.md
+issue_id=github:Axiotrel/governance#32
+issue_repo=Axiotrel/governance
+issue_number=32
+issue_url=https://github.com/Axiotrel/governance/issues/32
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-181.md
+dependencias=FT-178
+objetivo=Aplicar ao Supervisor designado, reconciliar a dispensa genérica por trivialidade e a condição de economia. Preservar papéis, comandos determinísticos, autoridade, capacidades e consentimento. Distribuir pelo mecanismo existente.
+
+FT-180|nome=Testes da decisão de delegação|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=pendente|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.261Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+origem=.ia.rules/state/requests/FT-178/request.md
+issue_id=github:Axiotrel/governance#32
+issue_repo=Axiotrel/governance
+issue_number=32
+issue_url=https://github.com/Axiotrel/governance/issues/32
+issue_state=em_desenvolvimento
+release=pendente
+plano=constructor/reports/FT-181.md
+dependencias=FT-179
+objetivo=Provar entrega condicional, regra obrigatória, duas exceções, casos mistos, evidências e contraprovas. Conferir rastreabilidade, APIs, custo, pacote e testes antes de vincular a issue à versão.
+
+FT-181|nome=Entrega e adoção da governança v0.1.29|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.262Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+origem=.ia.rules/state/requests/FT-181/request.md
+plano=constructor/reports/FT-181.md
+dependencias=FT-180
+objetivo=Publicar pelo orquestrador. Conferir tag, anexos, fechamento da issue, branches e atualização nesta raiz. Só depois da publicação confirmada, solicitar uma atualização por projeto no cliente com modelo econômico, comandos herdados e limites locais. Nenhuma escrita em outra raiz por esta execução.
