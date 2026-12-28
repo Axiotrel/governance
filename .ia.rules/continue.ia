@@ -1044,7 +1044,7 @@ dependencias=FT-178
 objetivo=Aplicar ao Supervisor designado, reconciliar a dispensa genérica por trivialidade e a condição de economia. Preservar papéis, comandos determinísticos, autoridade, capacidades e consentimento. Distribuir pelo mecanismo existente.
 resultado=Norma distribuída apenas ao Supervisor, com custo e seleção documentados.
 
-FT-180|nome=Testes da decisão de delegação|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.261Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
+FT-180|nome=Testes da decisão de delegação|tipo=implementacao_codigo|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.261Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-178/request.md
 issue_id=github:Axiotrel/governance#32
 issue_repo=Axiotrel/governance
@@ -1055,6 +1055,7 @@ release=pendente
 plano=constructor/reports/FT-181.md
 dependencias=FT-179
 objetivo=Provar entrega condicional, regra obrigatória, duas exceções, casos mistos, evidências e contraprovas. Conferir rastreabilidade, APIs, custo, pacote e testes antes de vincular a issue à versão.
+resultado=35 suítes aprovadas, nove contraprovas e validação da correlação.
 
 FT-181|nome=Entrega e adoção da governança v0.1.29|tipo=validacao_integracao|escopo=Tecnico|prioridade=alta|status=em_andamento|validacao=pendente_desenvolvedor|criado_em=2026-12-28T18:14:32.262Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-181/request.md
 origem=.ia.rules/state/requests/FT-181/request.md

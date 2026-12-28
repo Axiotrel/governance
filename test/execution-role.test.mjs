@@ -1,8 +1,8 @@
 // Autor: JeanCarloEM.com · https://jeancarloem.com
-// Repositório: https://github.com/Axiotrel/agents.md
+// Repositório: https://github.com/Axiotrel/governance
 // Licença: MPL-2.0 · https://www.mozilla.org/MPL/2.0/
 // Uso, cópia, modificação e distribuição conforme a MPL-2.0. Fornecido sem garantias.
-// RCF §25 · Seleção e entrega dos papéis operacionais.
+// RCF §§25 e 32 · Seleção e entrega dos papéis operacionais.
 
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
@@ -193,6 +193,49 @@ const dispatchCases = [
   ["terminal", /Trate cada terminal autorizado uma vez, sem sondagem prévia ou repetição por evento duplicado/u, "repita a cada evento"],
 ];
 const workerRules = loadExecutionRole(worker, root).rules;
+
+// §32 rege a decisão do Supervisor, anterior ao transporte. A autorização do
+// provedor, validada abaixo, continua obrigatória mesmo para código compatível.
+/** Confere o contrato entregue e rejeita dispensas conflitantes no restante do módulo. */
+function checkDelegation(text) {
+  const section = text.split("## Quando delegar")[1]?.split("## Despacho")[0];
+  assert.ok(section, "decisão antes do despacho");
+  assert.match(section, /Localworker disponível no dispositivo.*Supervisor designado DEVE delegar por padrão cada unidade cognitiva compatível com o tipo e as capacidades da IA instalada/u);
+  assert.match(section, /análise, planejamento, codificação, desenvolvimento, configuração/u);
+  assert.match(section, /Só há duas exceções, restritas à unidade afetada\. Registre o fundamento e a evidência antes/u);
+  assert.deepEqual([...section.matchAll(/^\d+\. \*\*([^*]+)\*\*/gmu)].map(match => match[1]),
+    ["Veto expresso do usuário.", "Inadequação previamente comprovada."]);
+  assert.match(section, /Evidência confiável .*falta de capacidade para a finalidade ou custo adicional superior ao benefício/u);
+  assert.match(section, /execução direta, somando processamento local e pago, orquestração, iterações, revisão e retrabalho do Supervisor e do Worker/u);
+  assert.match(section, /simplicidade, lentidão isolada e economia incerta não dispensam delegação.*confira as capacidades e ferramentas/u);
+  assert.match(section, /Separe tarefas mistas.*delegue o código compatível .*não puder gerar imagens ou controlar o computador/u);
+  assert.match(text, /Execute o determinístico diretamente por mecanismos gratuitos verificados do alvo/u);
+  assert.match(text, /Sem vínculo seguro, não despache/u);
+  assert.doesNotMatch(text, /Não delegue tarefa trivial|quando poupar processamento pago|delegação facultativa/iu);
+}
+
+checkDelegation(supervisorRules);
+for (const rule of workerRules) assert.doesNotMatch(rule, /## Quando delegar|DEVE delegar por padrão/u);
+assert.equal(supervisorRules.replace(/\r\n/gu, "\n"),
+  readFileSync(path.join(root, "src", files, "supervisor.md"), "utf8").replace(/\r\n/gu, "\n"));
+
+// Exercitar as contraprovas em memória evita tocar no pacote do consumidor.
+for (const [original, replacement] of [
+  ["DEVE delegar por padrão", "PODE delegar"],
+  ["Veto expresso do usuário", "Veto presumido"],
+  ["Evidência confiável", "Impressão"],
+  ["custo adicional superior ao benefício", "lentidão"],
+  ["revisão e retrabalho", "revisão"],
+  ["delegue o código compatível", "dispense a tarefa inteira"],
+  ["## Despacho", "3. **Preferência.**\n\n## Despacho"],
+]) {
+  assert.throws(() => checkDelegation(supervisorRules.replace(original, replacement)), assert.AssertionError, original);
+}
+for (const obsolete of ["Não delegue tarefa trivial.", "Delegue quando poupar processamento pago."]) {
+  assert.throws(() => checkDelegation(supervisorRules + "\n" + obsolete), assert.AssertionError);
+}
+
+
 // "Não repita a ação" é uma proteção. Procure a ordem afirmativa no início da frase.
 const instructions = handoffRule.toLowerCase().split(/(?:[.!?]\s+|\n+)/u);
 for (const [scenario, obligation, violation] of dispatchCases) {
