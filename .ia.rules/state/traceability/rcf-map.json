@@ -5980,13 +5980,13 @@
       "artifacts": [
         "src/.ia.rules/resources/execution-role/supervisor.md"
       ],
-      "commit": "",
+      "commit": "d7d5cdf8f240a19c32e9f9220bd0c10d5699fb8e",
       "ft": "FT-182",
       "id": "5aa1208507f534a6acbe057f",
       "line": 1958,
       "rcf": "RCF.md",
       "sentenceSha256": "676f028d5dfef42f815e7d7a862829e53527299d7903348e27787703818f7184",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     }
   ]
