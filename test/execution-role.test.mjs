@@ -198,6 +198,9 @@ const workerRules = loadExecutionRole(worker, root).rules;
 // provedor, validada abaixo, continua obrigatória mesmo para código compatível.
 /** Confere o contrato entregue e rejeita dispensas conflitantes no restante do módulo. */
 function checkDelegation(text) {
+  assert.match(text, /^# SUPERVISOR[^\n]*\n\s*\*\*Localworker obrigatório por unidade compatível/u);
+  assert.match(text, /Antes de cada unidade.*NÃO execute a unidade diretamente.*compactação NÃO autorizam dispensa/u);
+  assert.match(text, /Em cada checkpoint e repasse.*decisão e sua evidência.*job_id.*Após compactação.*recupere “Quando delegar” e reconcilie o job.*NÃO redespache trabalho já aceito/u);
   const section = text.split("## Quando delegar")[1]?.split("## Despacho")[0];
   assert.ok(section, "decisão antes do despacho");
   assert.match(section, /Localworker disponível no dispositivo.*Supervisor designado DEVE delegar por padrão cada unidade cognitiva compatível com o tipo e as capacidades da IA instalada/u);
@@ -222,6 +225,11 @@ assert.equal(supervisorRules.replace(/\r\n/gu, "\n"),
 // Exercitar as contraprovas em memória evita tocar no pacote do consumidor.
 for (const [original, replacement] of [
   ["DEVE delegar por padrão", "PODE delegar"],
+  ["Localworker obrigatório", "Localworker opcional"],
+  ["Antes de cada unidade", "Ao iniciar o chat"],
+  ["compactação NÃO autorizam", "compactação autorizam"],
+  ["reconcilie o job", "ignore o job"],
+  ["NÃO redespache", "Redespache"],
   ["Veto expresso do usuário", "Veto presumido"],
   ["Evidência confiável", "Impressão"],
   ["custo adicional superior ao benefício", "lentidão"],
