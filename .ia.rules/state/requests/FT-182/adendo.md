@@ -1,0 +1,1 @@
+chat=chatgtp (ide/suite)

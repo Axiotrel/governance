@@ -1063,3 +1063,8 @@ plano=constructor/reports/FT-181.md
 dependencias=FT-180
 objetivo=Publicar pelo orquestrador. Conferir tag, anexos, fechamento da issue, branches e atualização nesta raiz. Só depois da publicação confirmada, solicitar uma atualização por projeto no cliente com modelo econômico, comandos herdados e limites locais. Nenhuma escrita em outra raiz por esta execução.
 resultado=Release v0.1.29 e issue 32 conferidas, matriz aprovada, 16 pedidos enviados e adoção local validada em bf42b96. Divergência do verificador documentada.
+
+FT-182|nome=Continuidade da delegação Localworker v0.1.30|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_execucao|validacao=pendente_desenvolvedor|criado_em=2026-12-31T17:16:00Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-182/request.md
+origem=.ia.rules/state/requests/FT-182/request.md
+plano=constructor/reports/FT-182.md
+objetivo=Reforçar a obrigação do Supervisor no RCF §32 e na distribuição, testar retomadas, publicar v0.1.30 e conferir adoção na suíte.
