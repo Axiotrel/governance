@@ -1,4 +1,5 @@
-FT-182|nome=Continuidade da delegação Localworker v0.1.30|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_execucao|validacao=pendente_desenvolvedor|criado_em=2026-12-31T17:16:00Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-182/request.md
+FT-182|nome=Continuidade da delegação Localworker v0.1.30|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=concluido|validacao=pendente_desenvolvedor|criado_em=2026-12-31T17:16:00Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-182/request.md
 origem=.ia.rules/state/requests/FT-182/request.md
 plano=constructor/reports/FT-182.md
 objetivo=Reforçar a obrigação do Supervisor no RCF §32 e na distribuição, testar retomadas, publicar v0.1.30 e conferir adoção na suíte.
+resultado=v0.1.30 publicada e confirmada em 25 consumidores e nesta raiz. Evidências e limites em constructor/reports/FT-182.md.
