@@ -1,0 +1,4 @@
+FT-183|nome=Fila e limites do Supervisor v0.1.31|tipo=implementacao_normativa|escopo=Tecnico|prioridade=alta|status=em_execucao|validacao=pendente_desenvolvedor|criado_em=2027-01-01T22:07:00Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-183/request.md
+origem=.ia.rules/state/requests/FT-183/request.md
+plano=constructor/reports/FT-183.md
+objetivo=Impedir substituição por ocupação, exigir fila e espera e preservar a decisão na retomada. Publicar v0.1.31 e atualizar consumidores.

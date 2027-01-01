@@ -1,0 +1,1 @@
+Aqui, não utiulize localworker.
