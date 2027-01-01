@@ -198,6 +198,12 @@ const workerRules = loadExecutionRole(worker, root).rules;
 // provedor, validada abaixo, continua obrigatória mesmo para código compatível.
 /** Confere o contrato entregue e rejeita dispensas conflitantes no restante do módulo. */
 function checkDelegation(text) {
+  assert.match(text, /Ocupação exige espera, nunca substituição/u);
+  assert.match(text, /toda ação compatível que exija inferência, inclusive implementação.*fila cheia.*JAMAIS comprovam inaptidão nem autorizam substituição/u);
+  assert.match(text, /Antes de consumir processamento pago na exceção, demonstre a necessidade técnica/u);
+  assert.match(text, /DEVE enfileirar mesmo com o Worker ocupado.*QUEUED ou RUNNING.*aguarde o retorno por evento.*NÃO avance nas dependências/u);
+  assert.match(text, /WORKER_BUSY sem aceite, mantenha a unidade pendente.*recibo incerto, reconcilie/u);
+  assert.match(text, /somente supervisão independente.*parada obrigatória.*checkpoints e resumos a obrigação de esperar.*dependências bloqueadas/u);
   assert.match(text, /^# SUPERVISOR[^\n]*\n\s*\*\*Localworker obrigatório por unidade compatível/u);
   assert.match(text, /Antes de cada unidade.*NÃO execute a unidade diretamente.*compactação NÃO autorizam dispensa/u);
   assert.match(text, /Em cada checkpoint e repasse.*decisão e sua evidência.*job_id.*Após compactação.*recupere “Quando delegar” e reconcilie o job.*NÃO redespache trabalho já aceito/u);
@@ -225,6 +231,14 @@ assert.equal(supervisorRules.replace(/\r\n/gu, "\n"),
 // Exercitar as contraprovas em memória evita tocar no pacote do consumidor.
 for (const [original, replacement] of [
   ["DEVE delegar por padrão", "PODE delegar"],
+  ["nunca substituição", "ou substituição"],
+  ["JAMAIS comprovam", "comprovam"],
+  ["demonstre a necessidade técnica", "estime a demora"],
+  ["DEVE enfileirar", "PODE enfileirar"],
+  ["NÃO avance nas dependências", "avance nas dependências"],
+  ["mantenha a unidade pendente", "assuma a unidade"],
+  ["somente supervisão independente", "qualquer trabalho"],
+  ["resumos a obrigação de esperar", "resumos o tempo estimado"],
   ["Localworker obrigatório", "Localworker opcional"],
   ["Antes de cada unidade", "Ao iniciar o chat"],
   ["compactação NÃO autorizam", "compactação autorizam"],
