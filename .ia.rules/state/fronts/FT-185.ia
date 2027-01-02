@@ -1,4 +1,5 @@
-FT-185|nome=SemVer na automação da Governança|tipo=implementacao_codigo|escopo=Tecnico|prioridade=normal|status=em_andamento|criado_em=2027-01-02T03:29:24.1978729Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-185/request.md
+FT-185|nome=SemVer na automação da Governança|tipo=implementacao_codigo|escopo=Tecnico|prioridade=normal|status=concluido|validacao=pendente_desenvolvedor|criado_em=2027-01-02T03:29:24.1978729Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-185/request.md
 origem=.ia.rules/state/requests/FT-185/request.md
 plano=constructor/reports/FT-185.md
 objetivo=Implementar RCF §11.4 conforme FT-184 no fluxo oficial sem publicar release ou usar Localworker.
+resultado=Automação SemVer em d53156b. 35 suítes aprovadas. Versão 0.1.31 mantida, sem publicação.
