@@ -26,11 +26,13 @@ function main(argv = process.argv.slice(2), resume = null) {
     process.stdout.write(help());
     return 0;
   }
-  const version = normalizeReleaseVersion(options.version);
+  const tools = require("../../../core/runtime/scripts/repo-tools");
+  const decision = tools.repositoryProfile() === "canonical-constructor" ? tools.resolveRelease(options.version) : null;
+  const version = decision ? decision.version : normalizeReleaseVersion(options.version);
   const preflight = inspectPreflight(version, options);
 
   if (options.dryRun) {
-    printJson({ code: "RELEASE_PUBLISH_DRY_RUN", ...preflight, configuration: publicOptions(options), version, watch: !options.noWatch });
+    printJson({ code: "RELEASE_PUBLISH_DRY_RUN", ...preflight, configuration: publicOptions(options), version, decision, watch: !options.noWatch });
     return 0;
   }
 
@@ -91,7 +93,7 @@ function parseArgs(argv) {
       throw new UsageError(`PARAMETRO_INVALIDO:${value}`);
     }
   }
-  if (!options.help && !options.version) {
+  if (!options.help && !options.version && require("../../../core/runtime/scripts/repo-tools").repositoryProfile() !== "canonical-constructor") {
     throw new UsageError("PARAMETRO_NORMATIVO_AUSENTE:version");
   }
   for (const key of ["branch", "primary", "remote"]) {
@@ -103,7 +105,7 @@ function parseArgs(argv) {
 
 /** Executa help no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
 function help() {
-  return "Uso: release:publish <versao> [--dry-run] [--no-watch] [--branch <nome>] [--primary <nome>] [--remote <nome>] [--workflow <arquivo.yml>]\n";
+  return "Uso: release:publish [versao] [--dry-run] [--no-watch] [--branch <nome>] [--primary <nome>] [--remote <nome>] [--workflow <arquivo.yml>]\nVersão obrigatória no consumidor. Na Governança, use SemVer completo ou omita para inferir.\n";
 }
 
 /** Executa publicOptions no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
@@ -275,7 +277,8 @@ function waitForRemoteRelease(version, triggerCommit, options, product) {
     throw new Error(`CONVERGENCIA_REMOTA_PENDENTE:dev=${dev};${primary}=${primaryCommit}`);
   }
   const release = JSON.parse(run("gh", ["release", "view", `v${version}`, "--json", "url,tagName,isDraft,isPrerelease,assets,body"], { timeout: 120000 }).stdout);
-  if (release.tagName !== `v${version}` || release.isDraft || release.isPrerelease) {
+  const prerelease = !product && require("../../../core/runtime/scripts/release-semver").requireVersion(version).pre.length > 0;
+  if (release.tagName !== `v${version}` || release.isDraft || release.isPrerelease !== prerelease) {
     throw new Error(`RELEASE_REMOTO_INVALIDO:v${version}`);
   }
   const policy = require("../../../core/runtime/scripts/release-trigger-policy");

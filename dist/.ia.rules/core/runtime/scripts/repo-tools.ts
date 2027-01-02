@@ -710,6 +710,7 @@ function buildDist(options = {}) {
       baseTag: preservedRelease.baseTag || "",
       commit: preservedRelease.commit,
       inference: preservedRelease.inference,
+      ...(preservedRelease.semver ? { semver: preservedRelease.semver } : {}),
       notesSha256: crypto.createHash("sha256").update(releaseNotes, "utf8").digest("hex"),
       previousRelease: preservedRelease.previousRelease || preservedRelease.baseTag || "",
       issues: releaseIssueLinks(releaseVersion),
@@ -1098,9 +1099,7 @@ function verify() {
 
 /** Resolve o perfil local sem inferir papel por nome de pacote, diretório src ou posição do runtime. */
 function repositoryProfile() {
-  const manifest = JSON.parse(fs.readFileSync(PACKAGE_PATH, "utf8"));
-  const governance = manifest.agentsGovernance && typeof manifest.agentsGovernance === "object" ? manifest.agentsGovernance : {};
-  return governance.repositoryProfile === "canonical-constructor" ? "canonical-constructor" : "consumer";
+  return require("./configuration").repositoryProfile(ROOT_DIR);
 }
 
 /** Valida a instalação gerenciada do consumidor sem executar o pipeline-fonte do construtor canônico. */
@@ -2039,6 +2038,13 @@ function readPackageVersion() {
 function resolveRelease(value, localAssembly = false) {
   const raw = String(value || "").trim();
   const commit = runProcess("git", ["rev-parse", "HEAD"]).stdout.trim();
+  if (repositoryProfile() === "canonical-constructor") {
+    const { resolveGovernanceVersion } = require("./release-semver");
+    const manifest = JSON.parse(fs.readFileSync(PACKAGE_PATH, "utf8")).version;
+    const result = resolveGovernanceVersion(raw, manifest, args => runProcess("git", args).stdout);
+    assertReleaseTagAvailable(result.version, "");
+    return { ...result, commit, explicit: Boolean(raw) };
+  }
   const baseTag = findLatestReleaseTag();
   const explicit = Boolean(raw);
   let version;
@@ -2136,18 +2142,7 @@ function normalizeReleaseVersion(value) {
   if (!raw) {
     return "";
   }
-
-  const match = raw.match(/^(\d+)\.(\d+)(?:\.(\d+))?(?:-([0-9A-Za-z.-]+))?$/u);
-
-  if (!match) {
-    throw new Error(`Versao de release invalida: ${value}`);
-  }
-
-  const major = match[1];
-  const minor = match[2];
-  const patch = match[3] || "0";
-  const suffix = match[4] ? `-${match[4]}` : "";
-  return `${major}.${minor}.${patch}${suffix}`;
+  return require("../../../scenarios/release/scripts/release-workflow").normalizeReleaseVersion(raw, ROOT_DIR);
 }
 
 /** Executa buildReleaseNotes no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
@@ -2382,6 +2377,7 @@ module.exports = {
   main,
   resolveExistingReleaseTrigger,
   resolveRelease,
+  repositoryProfile,
   releasePlan,
   validateSourceDistributionManifest,
   validateDist,

@@ -153,8 +153,11 @@ function isReleaseTriggerPath(filePath) {
 }
 
 /** Executa normalizeReleaseVersion no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
-function normalizeReleaseVersion(value) {
+function normalizeReleaseVersion(value, root = ROOT_DIR) {
   const raw = String(value || "").trim();
+  if (require("../../../core/runtime/scripts/configuration").repositoryProfile(root) === "canonical-constructor") {
+    return require("../../../core/runtime/scripts/release-semver").requireVersion(raw).value;
+  }
   const match = raw.match(/^(\d+)\.(\d+)(?:\.(\d+))?(?:-([0-9A-Za-z.-]+))?$/u);
 
   if (!match) {

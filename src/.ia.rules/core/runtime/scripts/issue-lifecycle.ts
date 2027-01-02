@@ -236,7 +236,11 @@ function publicTarget(target) { return { ft: target.ft, issue: target.issue, iss
 /** Executa normalizeFt no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
 function normalizeFt(value) { const ft = String(value || "").toUpperCase(); if (!/^FT-\d{3,}$/u.test(ft)) throw new UsageError("PARAMETRO_INVALIDO:ft"); return ft; }
 /** Executa normalizeVersion no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
-function normalizeVersion(value) { const version = String(value || "").trim(); if (!/^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/u.test(version)) throw new UsageError("PARAMETRO_INVALIDO:version"); return version; }
+function normalizeVersion(value) {
+  const version = String(value || "").trim();
+  if (!require("./release-semver").parseVersion(version)) throw new UsageError("PARAMETRO_INVALIDO:version");
+  return version;
+}
 /** Executa timestamp no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
 function timestamp() { const now = new Date(); return now.toISOString().replace(/[-:TZ]/gu, "").slice(0, 14).replace(/^(\d{8})(\d{6})$/u, "$1.$2"); }
 /** Executa readMemory no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */

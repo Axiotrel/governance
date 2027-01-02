@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Versao do release no formato 0.0.0 ou 0.0.0-beta
+        description: SemVer completo sem v (ex. 1.2.3-rc.1+build.42) ou vazio para inferir
         required: false
         type: string
   push:
@@ -84,13 +84,11 @@ jobs:
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             version="$INPUT_VERSION"
             release_file=''
-            if [ -z "$version" ]; then
-                version="$(node -e "const {resolveRelease}=require('./.ia.rules/core/runtime/scripts/repo-tools');process.stdout.write(resolveRelease('').version)")"
-            fi
           else
             version="$DETECT_VERSION"
             release_file="$DETECT_FILE"
           fi
+          version="$(CANDIDATE="$version" node -e "const {resolveRelease}=require('./.ia.rules/core/runtime/scripts/repo-tools');process.stdout.write(resolveRelease(process.env.CANDIDATE).version)")"
           printf 'RELEASE_VERSION=%s\n' "$version" >> "$GITHUB_ENV"
           printf 'RELEASE_FILE=%s\n' "$release_file" >> "$GITHUB_ENV"
 
@@ -166,7 +164,9 @@ jobs:
           git tag "v${RELEASE_VERSION}"
           retry git push origin "v${RELEASE_VERSION}"
           documentation="$(node -p "require('./dist/release.json').release.documentation.asset")"
-          retry gh release create "v${RELEASE_VERSION}" "dist/agents-v${RELEASE_VERSION}.zip" "${documentation}#Documentação v${RELEASE_VERSION} (ZIP)" "dist/release-note.txt" --title "v${RELEASE_VERSION}" --notes-file "dist/release-note.txt" --latest
+          channel=--latest
+          if [[ "${RELEASE_VERSION%%+*}" == *-* ]]; then channel=--prerelease; fi
+          retry gh release create "v${RELEASE_VERSION}" "dist/agents-v${RELEASE_VERSION}.zip" "${documentation}#Documentação v${RELEASE_VERSION} (ZIP)" "dist/release-note.txt" --title "v${RELEASE_VERSION}" --notes-file "dist/release-note.txt" "$channel"
           retry gh release view "v${RELEASE_VERSION}" --json assets | node -e 'const fs=require("node:fs");require("./.ia.rules/core/runtime/scripts/release-trigger-policy").assertReleaseAssets(process.env.RELEASE_VERSION,JSON.parse(fs.readFileSync(0,"utf8")).assets)'
           node .ia.rules/scenarios/release/scripts/release-hooks.js published "$RELEASE_VERSION" "dist/agents-v${RELEASE_VERSION}.zip"
           AGENTS_GITHUB_TOKEN="$GH_TOKEN" node .ia.rules/core/runtime/scripts/issue-lifecycle.js complete-release "$RELEASE_VERSION" --role constructor --authorize

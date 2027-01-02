@@ -18,7 +18,7 @@ const PACKAGE_PATH = path.join(ROOT_DIR, "package.json");
 /** Executa main no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
 function main(argv = process.argv.slice(2)) {
   const options = parseArgs(argv);
-  if (options.help || options.dryRun) return standardMain(argv);
+  if (options.help || options.dryRun || !options.version) return standardMain(argv);
   const version = normalizeReleaseVersion(options.version);
   if (!isResumable(version)) return standardMain(argv);
   return standardMain(argv, { assertPreflight, runTransient });

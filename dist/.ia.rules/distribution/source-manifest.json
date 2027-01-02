@@ -649,6 +649,30 @@
       }
     },
     {
+      "path": ".ia.rules/core/runtime/scripts/release-semver.ts",
+      "profile": "consumer-runtime",
+      "destination": ".ia.rules/core/runtime/scripts/release-semver.ts",
+      "purpose": "runtime reutilizavel no destino",
+      "roles": [
+        "final",
+        "constructor"
+      ],
+      "condition": "managed-command-or-scenario-runtime",
+      "ownership": "managed",
+      "validation": [
+        "source-exists",
+        "destination-unique",
+        "integrity-at-build"
+      ],
+      "language": "typescript",
+      "artifact": {
+        "destination": ".ia.rules/core/runtime/scripts/release-semver.js",
+        "format": "commonjs",
+        "target": "node24",
+        "builder": "typescript@7.0.2+esbuild@0.28.1"
+      }
+    },
+    {
       "path": ".ia.rules/core/runtime/scripts/release-trigger-policy.ts",
       "profile": "consumer-runtime",
       "destination": ".ia.rules/core/runtime/scripts/release-trigger-policy.ts",

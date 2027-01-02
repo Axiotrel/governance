@@ -75,4 +75,10 @@ function deepFreeze(value) {
   return Object.freeze(value);
 }
 
-module.exports = { deepMerge, loadConfiguration, parseConfig, validateRequiredObject };
+/** O perfil vem do manifesto local, sem inferência pelo diretório ou nome do pacote. */
+function repositoryProfile(root) {
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
+  return manifest.agentsGovernance?.repositoryProfile === "canonical-constructor" ? "canonical-constructor" : "consumer";
+}
+
+module.exports = { deepMerge, loadConfiguration, parseConfig, repositoryProfile, validateRequiredObject };

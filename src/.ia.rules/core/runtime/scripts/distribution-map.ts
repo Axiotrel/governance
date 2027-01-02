@@ -107,7 +107,7 @@ const DEFAULT_MIN_PROCESSOR_VERSION = "1.0.0";
 /** Executa distributionMapFileName no fluxo deste módulo; centraliza contrato reutilizável e preserva validações do chamador. */
 function distributionMapFileName(version) {
   const normalized = String(version || "").trim();
-  if (!/^\d+\.\d+\.\d+(?:[-+][A-Za-z0-9.-]+)?$/u.test(normalized)) {
+  if (!require("./release-semver").parseVersion(normalized)) {
     throw new Error(`VERSAO_MAPA_DISTRIBUICAO_INVALIDA:${version}`);
   }
   return `distribution-map-${normalized}.json`;

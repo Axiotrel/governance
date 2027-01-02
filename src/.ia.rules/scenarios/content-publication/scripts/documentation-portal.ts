@@ -127,7 +127,7 @@ function snapshot(root, ref, cache = new Map()) {
 
 /** Materializa ZIP determinístico em diretório próprio e troca o destino somente após compactar. */
 function packageDocumentation(root, version, revision = "HEAD") {
-  if (!/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/u.test(version)) throw new Error("VERSAO_DOCUMENTAL_INVALIDA");
+  if (!require("../../../core/runtime/scripts/release-semver").parseVersion(version)) throw new Error("VERSAO_DOCUMENTAL_INVALIDA");
   const boundary = resolveRepositoryBoundary(root);
   const data = snapshot(root, revision);
   const cache = assertRepositoryTarget(boundary, CACHE);
