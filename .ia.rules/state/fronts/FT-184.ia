@@ -1,0 +1,4 @@
+FT-184|nome=SemVer da Governança|tipo=implementacao_normativa|escopo=Tecnico|prioridade=normal|status=em_andamento|criado_em=2027-01-02T03:22:00.8604584Z|autorizacao=humana|autorizacao_fonte=.ia.rules/state/requests/FT-184/request.md
+origem=.ia.rules/state/requests/FT-184/request.md
+plano=constructor/reports/FT-184.md
+objetivo=Adotar SemVer no RCF §11.4 da Governança sem alterar a versão nem gerar release.

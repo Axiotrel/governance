@@ -1,0 +1,1 @@
+Normatize no RCF: agora o método de versionamento da governança passa a ser o SemVer - não implica em necessidade de release.
