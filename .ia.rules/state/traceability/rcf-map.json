@@ -2522,15 +2522,17 @@
     },
     {
       "artifacts": [
-        "RCF.md"
+        ".github/workflows/release.yml",
+        "src/.ia.rules/core/runtime/scripts/release-semver.ts",
+        "src/.ia.rules/core/runtime/scripts/repo-tools.ts"
       ],
-      "commit": "23e1ac3f539868e0c9982074aaa6e9846b2ee0e4",
-      "ft": "FT-184",
+      "commit": "",
+      "ft": "FT-185",
       "id": "f705fe9bf303d8e1eff93ff7",
       "line": 1244,
       "rcf": "RCF.md",
       "sentenceSha256": "aae7f0d9b5a8df5dd7d9535fb47fce57ef057bb0c7e72260e1c98e4810371b94",
-      "state": "synchronized",
+      "state": "pending",
       "syncCommit": ""
     },
     {
