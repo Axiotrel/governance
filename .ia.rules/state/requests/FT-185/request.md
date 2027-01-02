@@ -1,0 +1,1 @@
+Agora implemente o SemVer na automação de release da Governança, conforme normatizado no RCF, sem publicar nova release. Aqui, não utilize o Localworker.
